@@ -1,4 +1,4 @@
-
+<!--
 # 👋 안녕하세요, 한혜진입니다
 ### 💻 풀스택 개발자 | 전 퍼블리셔 | AI 학습 중
 
@@ -30,10 +30,13 @@
 - [블로그](https://jinnyspace.tistory.com/) · jinnyspace.tistory.com
 - [Notion](https://app.notion.com/p/c6fdb8a6d3a1831395f9812eb34a45f0)
 
-
 <br/>
 ---
 <br/>
+-->
+
+
+<img src="https://capsule-render.vercel.app/api?type=blur&&color=2F5BDE&fontColor=2F5BDE&height=300&section=header&text=Hi%20I%20am%20Hyejin%20Han&fontSize=70" />
 
 
 # 👋 Hi, I'm Hyejin Han
