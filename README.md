@@ -26,7 +26,7 @@
 
 ### 연락처
 - [GitHub](https://github.com/hyejinspace)
-- [이메일](mailto:hyejinny98@gmail.com)
+- [이메일](mailto:hyejinny98@gmail.com) hyejinny98@gmail.com
 - [블로그](https://jinnyspace.tistory.com/)
 - [Notion](https://app.notion.com/p/c6fdb8a6d3a1831395f9812eb34a45f0)
 
