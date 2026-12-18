@@ -33,11 +33,7 @@
 방문해 주셔서 감사합니다! ✨
 
 <br/>
-<br/>
-
 ---
-
-<br/>
 <br/>
 
 
@@ -75,5 +71,3 @@ Currently studying AI object detection with LangChain.
 Thanks for visiting! ✨
 
 
-<br/>
-<br/>
