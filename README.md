@@ -30,7 +30,6 @@
 - [블로그](https://jinnyspace.tistory.com/)
 - [Notion](https://app.notion.com/p/c6fdb8a6d3a1831395f9812eb34a45f0)
 
-방문해 주셔서 감사합니다! ✨
 
 <br/>
 ---
