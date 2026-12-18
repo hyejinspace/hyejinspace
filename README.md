@@ -34,9 +34,12 @@
 ---
 <br/>
 -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=blur&&color=B4FFEE&fontColor=2F5BDE&height=300&section=header&text=Hi%20I%20am%20Hyejin%20Han&fontSize=70" />
 
 
-<img src="https://capsule-render.vercel.app/api?type=blur&&color=2F5BDE&fontColor=2F5BDE&height=300&section=header&text=Hi%20I%20am%20Hyejin%20Han&fontSize=70" />
+  
 ### 💻 Full Stack Developer | Former UI Developer | AI Learner
 
 Former UI Developer turned full-stack developer, focused on **React, TypeScript, and Next.js**.  
@@ -62,11 +65,12 @@ Currently studying AI object detection with LangChain.
 </p>
 
 ### Connect with Me
-- [GitHub](https://github.com/hyejinspace) · github.com/hyejinspace
-- [Email](mailto:hyejinny98@gmail.com) · hyejinny98@gmail.com
-- [Blog](https://jinnyspace.tistory.com/) · jinnyspace.tistory.com
-- [Notion](https://app.notion.com/p/c6fdb8a6d3a1831395f9812eb34a45f0)
+[GitHub](https://github.com/hyejinspace) | github.com/hyejinspace <br/>
+[Email](mailto:hyejinny98@gmail.com) | hyejinny98@gmail.com <br/>
+[Blog](https://jinnyspace.tistory.com/) | jinnyspace.tistory.com 
 
 Thanks for visiting! ✨
+
+</div>
 
 
