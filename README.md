@@ -37,9 +37,6 @@
 
 
 <img src="https://capsule-render.vercel.app/api?type=blur&&color=2F5BDE&fontColor=2F5BDE&height=300&section=header&text=Hi%20I%20am%20Hyejin%20Han&fontSize=70" />
-
-
-# 👋 Hi, I'm Hyejin Han
 ### 💻 Full Stack Developer | Former UI Developer | AI Learner
 
 Former UI Developer turned full-stack developer, focused on **React, TypeScript, and Next.js**.  
